@@ -36,3 +36,5 @@ fonts/, webfonts/          the icon font files the two Font Awesome stylesheets 
 5. Stop the server with Ctrl+C when you are done.
 
 The case is mixed on purpose: the stylesheets sit in `CSS` and the scripts in `javascript`, and the page asks for each with exactly that spelling. Double-clicking `index.html` opens the page too; use the server if the icons come up as empty boxes, because some browsers refuse to load font files from a `file://` page.
+
+**Responsive layout:** the page was laid out for a desktop only. It now fits from a 360px phone up to a wide desktop: the hero headline scales with the screen, the section headings and intro lines shrink instead of overflowing, the client photos are bigger than a 34px thumbnail on a phone, the carousel arrows are big enough to tap, the contact block no longer pushes the page 60px wider than the screen, and the stylesheet's single media query is valid CSS again (it had `and(max-width...)`, so it never applied). Nothing in the copy, the images or the Bootstrap version changed.
