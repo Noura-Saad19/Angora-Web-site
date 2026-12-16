@@ -29,7 +29,7 @@ body{
     padding-left: 20px;
 }
 .caption-content h1{
-    font-size: 5rem;
+    font-size: clamp(2.25rem, 9vw, 5rem);
     font-weight: 800;
 }
 .bg1{
@@ -221,7 +221,7 @@ opacity: 1;
 }
 .social-icon a{
     color: white;
-    font-size: 18;
+    font-size: 18px;
     padding: 15px;
 }
 .opinion h3{
@@ -350,7 +350,7 @@ font-size: 20px;
 /* end of footer style */
 
 
-@media screen and(max-width:770px) and (min-width:500px){
+@media screen and (max-width: 770px) and (min-width: 500px){
 .w-25{
     display: block;
     text-align: center;
@@ -363,4 +363,40 @@ font-size: 20px;
     width: 75% !important;
     font-size: 10px;
 }
+}
+/* Small screens: headings and client photos were sized for a desktop only. */
+@media (max-width: 767.98px) {
+    .about-title h2, .team-title h2, .service-title h2, .client-title h2, .intouch-title h2{
+        font-size: clamp(2rem, 10vw, 4rem);
+    }
+
+    .about-title h3, .team-title h3, .service-title h3, .client-title h3, .intouch-title h3{
+        font-size: clamp(1.5rem, 7vw, 38px);
+    }
+
+    .about-title p, .team-title p, .service-title p, .client-title p, .intouch-title p{
+        font-size: 1rem;
+        margin-bottom: 40px;
+    }
+
+    .single-box p{
+        font-size: 1.1rem;
+    }
+
+    .img-width{
+        width: 25% !important;
+    }
+
+    .w-25{
+        width: 100% !important;
+    }
+
+    .intouch-info h3{
+        font-size: 1.5rem;
+    }
+
+    .previous, .next{
+        width: 12%;
+        height: 10%;
+    }
 }
