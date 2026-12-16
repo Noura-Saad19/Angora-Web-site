@@ -400,3 +400,48 @@ font-size: 20px;
         height: 10%;
     }
 }
+
+/* Navbar: it is fixed on every screen, so it needs its own surface instead of sitting
+   transparent on top of whatever scrolls under it. */
+.navbar.fixed-top {
+    background-color: #121212 !important;
+    min-height: 64px;
+    padding: 0.5rem 1rem !important;
+    border-color: transparent !important;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.28);
+    z-index: 1030;
+}
+
+.navbar .navbar-brand img {
+    max-height: 36px;
+    width: auto;
+}
+
+/* Collapsed menu on phones and tablets: the links used to be painted straight over the
+   hero photo. Give the open menu its own panel below the bar. */
+@media (max-width: 991.98px) {
+    .navbar .navbar-collapse {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background-color: #0c0c0c;
+        padding: 0.5rem 1rem 1rem;
+        box-shadow: 0 12px 24px rgba(0, 0, 0, 0.35);
+        max-height: calc(100vh - 64px);
+        overflow-y: auto;
+    }
+
+    .nav-list ul li {
+        padding-left: 0;
+    }
+
+    .navbar .nav-link {
+        padding: 0.6rem 0;
+    }
+
+    .navbar .navbar-social-icons {
+        padding-left: 0 !important;
+        padding-top: 0.5rem;
+    }
+}
